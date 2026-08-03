@@ -1,0 +1,58 @@
+{
+  "project_name": "نظام إدارة أمان المعلومات",
+  "project_type": "information_security_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "users",
+    "roles",
+    "permissions",
+    "access_logs"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_users",
+    "create_user",
+    "edit_user",
+    "delete_user",
+    "list_roles",
+    "create_role",
+    "edit_role",
+    "delete_role",
+    "list_permissions",
+    "create_permission",
+    "edit_permission",
+    "delete_permission",
+    "access_logs"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_users",
+      "list_roles",
+      "list_permissions",
+      "access_logs"
+    ],
+    "admin": [
+      "index",
+      "list_users",
+      "list_roles",
+      "list_permissions",
+      "create_user",
+      "edit_user",
+      "delete_user",
+      "create_role",
+      "edit_role",
+      "delete_role",
+      "create_permission",
+      "edit_permission",
+      "delete_permission",
+      "access_logs"
+    ]
+  }
+}
